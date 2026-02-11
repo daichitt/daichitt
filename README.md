@@ -1,5 +1,5 @@
 # About me
-Full-stack software engineer with 4+ years of experience, technologies Python, Node.js, TypeScript, React
+Full-stack software engineer with 5+ years of experience, technologies Python, Node.js, TypeScript, React
 
 ## Skills 
 
