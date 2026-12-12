@@ -1,5 +1,7 @@
 # About me
-Full-stack software engineer with 5+ years of experience, technologies Python, Node.js, TypeScript, React
+Software engineer with 6+ years of experience, currently working as a software engineer and Bridge SE based in Hanoi (with experience across Hanoi and Tokyo).
+
+- **Current focus:** Python, AWS (Lambda, CDK)
 
 ## Skills 
 
@@ -9,6 +11,10 @@ Node.js, Python
 ### Frontend current
 React, TypeScript
 
+### Infra
+AWS CDK, Azure, Terraform
+
+<!--
 ## Work Experience
 
 ### Individual Business (May 2022 ~ Present)
@@ -38,9 +44,9 @@ Job Title: Junior Software Engineer
 - Development: Rails, Ruby, MySQL, JavaScript, jQuery
 
 July 2020 - December 2020: (omitted)
-
+-->
 ## Education
-- September 2022 - Present: Hanoi University
+- September 2022 - Graduated in luly 2026 : Hanoi University
 
 ## 🗣 Languages
 
@@ -50,6 +56,10 @@ Native speaker
 ### English 🇺🇸
 
 Upper-intermediate English
+
+### Vietnamese 🇻🇳
+
+Beginner
 
 ## Connect with me
 
